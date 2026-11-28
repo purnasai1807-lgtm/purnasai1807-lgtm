@@ -8,7 +8,7 @@ I enjoy turning ideas into real-world applications, exploring Generative AI, and
 
 - 💻 Software Developer at **eSparkBiz**
 - 🏢 **3+ internships** across my professional learning journey
-- 🏆 **3★ Coder on CodeChef**
+- 🏆 **4★ Coder on CodeChef**
 - 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI
 - 🌐 Building full-stack applications and SaaS products
 - 👨‍💻 Technical Leader at **WiDS × Synaps Club, ACE Engineering College**
@@ -157,7 +157,7 @@ My personal developer portfolio showcasing my profile, projects, and development
 
 ## 🏆 Competitive Programming
 
-- ⭐ **3★ CodeChef Coder**
+- ⭐ **4★ CodeChef Coder**
 - 🧩 Practice problem-solving and algorithmic thinking.
 - 💡 Continuously improve programming fundamentals and coding efficiency.
 
