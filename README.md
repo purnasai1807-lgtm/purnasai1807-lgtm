@@ -1,6 +1,6 @@
 ## Hi there , I'm Purna Sai Avvaru
 
-### 🚀 Software Developer | AI Engineer in Progress | Full-Stack Developer | 3★ CodeChef Coder
+### 🚀 Software Developer | AI Engineer in Progress | Full-Stack Developer | 4★ CodeChef Coder
 
 I'm a Computer Science & Data Science (CSD) student at **ACE Engineering College, Hyderabad**, passionate about building practical software products, AI-powered applications, and scalable full-stack solutions.
 
