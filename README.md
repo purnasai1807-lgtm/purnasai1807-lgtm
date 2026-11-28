@@ -11,7 +11,7 @@ I enjoy turning ideas into real-world applications, exploring Generative AI, and
 - 🏆 **4★ Coder on CodeChef**
 - 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI
 - 🌐 Building full-stack applications and SaaS products
-- 👨‍💻 Technical Leader at **WiDS × Synaps Club, ACE Engineering College**
+- 👨‍💻 Technical Lead at **WiDS × Synaps Club, ACE Engineering College**
 - 🎯 Goal: Become an AI Engineer and Software Engineer who builds impactful products
 
 ---
