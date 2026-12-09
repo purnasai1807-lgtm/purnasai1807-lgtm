@@ -13,7 +13,6 @@ I enjoy turning ideas into real-world applications, exploring Generative AI, and
 - 🌐 Building full-stack applications and SaaS products
 - 👨‍💻 Technical Lead at **WiDS × Synaps Club, ACE Engineering College**
 - 🎯 Goal: Become an AI Engineer and Software Engineer who builds impactful products
-
 ---
 
 ## 🌐 Connect With Me
