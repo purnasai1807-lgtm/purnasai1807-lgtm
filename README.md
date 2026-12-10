@@ -216,10 +216,8 @@ B.Tech — Computer Science & Data Science (CSD)
 I believe in continuous learning, practical experimentation, and transforming ideas into useful products. My long-term goal is to combine AI and software engineering to build intelligent applications that solve real-world problems.
 
 ---
-
 <p align="center">
   <b>Thanks for visiting my profile! 🚀</b>
   <br/>
   Let's connect, collaborate, and build something impactful.
 </p>
-
